@@ -1,0 +1,24 @@
+#Build folders
+Debug/
+Release/
+build/
+
+# STM32CubeIDE specific
+.settings/
+.project
+.cproject
+
+# Object & binary files
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+
+# Logs & temp
+*.log
+*.tmp
+
+# OS files
+.Ds_Store
+Thumbs.db
