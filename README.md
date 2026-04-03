@@ -40,13 +40,13 @@ This project implements a real-time pedometer (step counter) using an STM32 micr
 ---
 
 ## 🔧 Key Parameters
-```c
 #define THRESHOLD 19000.0f
 #define SWING_SPEED_THRESHOLD 20.0f
 #define ACCEL_SCALE 16384.0
+#define GYRO_SCALE 131.0f
 
 ## 🧵 FreeRTOS Tasks
 Timer Task → triggers sensor read
 Processing Task → detects steps
 Notify Task → prints step count
-#define GYRO_SCALE 131.0f
+
